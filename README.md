@@ -73,7 +73,7 @@ TugasAlproPuRel/
 
 ## Cara Cepat Menjalankan
 
-Pastikan **JDK 11 atau lebih baru** sudah terpasang. Dari folder root proyek (`~/Desktop/TugasAlproPuRel`), jalankan perintah berikut di Terminal:
+Pastikan **JDK 11 atau lebih baru** sudah terpasang. Dari folder root proyek, jalankan perintah berikut di Terminal:
 
 ```bash
 # 1. Compile seluruh proyek
