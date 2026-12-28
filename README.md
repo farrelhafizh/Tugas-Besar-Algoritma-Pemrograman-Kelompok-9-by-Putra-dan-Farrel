@@ -123,3 +123,6 @@ python3 scripts/generate_charts.py
 ![Perbandingan Waktu Eksekusi Searching](results/charts/searching_waktu_n10000.png)
 ![Perbandingan Jumlah Comparisons Searching](results/charts/searching_perbandingan_n10000.png)
 ---
+Pembahasan lengkap mengenai kompleksitas waktu/ruang dan interpretasi data tersedia di [`docs/analisis_kompleksitas.md`](docs/analisis_kompleksitas.md).
+
+
