@@ -98,12 +98,12 @@ python3 scripts/generate_charts.py
 
 | Algoritma | Skenario | Avg Waktu (ms) | Avg Perbandingan | Valid |
 | --- | --- | --- | --- | --- |
-| Merge Sort | Random | `0.9982` | `120,545` | PASS |
-| Bubble Sort | Random | `55.1193` | `49,988,097` | PASS |
-| Merge Sort | Ascending | `0.3255` | `69,008` | PASS |
-| Bubble Sort | Ascending | `0.0072` | `9,999` | PASS |
-| Merge Sort | Descending | `0.4044` | `67,192` | PASS |
-| Bubble Sort | Descending | `114.1391` | `49,995,000` | PASS |
+| Merge Sort | Random | `1.7795` | `120,545` | PASS |
+| Bubble Sort | Random | `153.1020` | `49,988,097` | PASS |
+| Merge Sort | Ascending | `0.5686` | `69,008` | PASS |
+| Bubble Sort | Ascending | `0.0078` | `9,999` | PASS |
+| Merge Sort | Descending | `0.7219` | `67,192` | PASS |
+| Bubble Sort | Descending | `112.9145` | `49,995,000` | PASS |
 
 ![Perbandingan Waktu Eksekusi Sorting](results/charts/sorting_waktu_vs_ukuran.png)
 ![Perbandingan Jumlah Comparisons Sorting](results/charts/sorting_perbandingan_vs_ukuran.png)
@@ -111,14 +111,14 @@ python3 scripts/generate_charts.py
 
 | Algoritma | Skenario Target | Avg Waktu (ns) | Avg Perbandingan | Valid |
 | --- | --- | --- | --- | --- |
-| Fibonacci Search | Target Awal | `1166.80` | `20.0` | PASS |
-| Linear Search | Target Awal | `366.80` | `1.0` | PASS |
-| Fibonacci Search | Target Tengah | `1308.00` | `18.0` | PASS |
-| Linear Search | Target Tengah | `20625.00` | `5000.0` | PASS |
-| Fibonacci Search | Target Akhir | `1216.80` | `7.0` | PASS |
-| Linear Search | Target Akhir | `30433.20` | `9998.0` | PASS |
-| Fibonacci Search | Target Tidak Ada (10001) | `1583.60` | `19.0` | PASS |
-| Linear Search | Target Tidak Ada (10001) | `33833.40` | `10000.0` | PASS |
+| Fibonacci Search | Target Awal | `1680.00` | `20.0` | PASS |
+| Linear Search | Target Awal | `740.00` | `1.0` | PASS |
+| Fibonacci Search | Target Tengah | `1660.00` | `18.0` | PASS |
+| Linear Search | Target Tengah | `23560.00` | `5000.0` | PASS |
+| Fibonacci Search | Target Akhir | `1640.80` | `7.0` | PASS |
+| Linear Search | Target Akhir | `35380.00` | `9998.0` | PASS |
+| Fibonacci Search | Target Tidak Ada (10001) | `1860.00` | `19.0` | PASS |
+| Linear Search | Target Tidak Ada (10001) | `32020.00` | `10000.0` | PASS |
 
 ![Perbandingan Waktu Eksekusi Searching](results/charts/searching_waktu_n10000.png)
 ![Perbandingan Jumlah Comparisons Searching](results/charts/searching_perbandingan_n10000.png)
