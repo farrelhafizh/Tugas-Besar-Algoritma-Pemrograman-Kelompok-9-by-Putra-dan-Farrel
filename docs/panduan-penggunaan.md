@@ -16,7 +16,7 @@ Dokumen ini menjelaskan cara mengompilasi dan menjalankan seluruh modul pada rep
 
 ## 2. Menjalankan Lewat Terminal
 
-Jalankan seluruh perintah berikut dari folder root proyek (`Tugas-Besar-Algoritma-Pemrograman-Kelompok-9-by-Putra-dan-Farrel2`).
+Jalankan seluruh perintah berikut dari folder root proyek (`Tugas-Besar-Algoritma-Pemrograman-Kelompok-9-by-Putra-dan-Farrel`).
 
 ### A. Kompilasi Seluruh Proyek
 
