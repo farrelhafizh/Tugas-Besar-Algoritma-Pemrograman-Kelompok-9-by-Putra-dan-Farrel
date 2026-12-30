@@ -11,7 +11,7 @@ Studi kasus yang digunakan adalah **Antrean Pasien** (`studiKasus = 3`, atribut 
 | Nama | Username | Peran & Modul Utama |
 | :--- | :--- | :--- |
 | Muhammad Aqilah Sardi Syaputra 202510370110004 | **`aqilahputra`** | Project Lead, Infrastruktur Repo, `DataGenerator`, `BenchmarkResult`, `BenchmarkRunner`, `CsvExporter`, CLI `Main`, Grafik & Dokumentasi Final |
-| Muhammad Farrel Hafizh Al Bintang 202510370110012 | **`farrelhafizh`** | `ArrayUtils`, `SortResult`, `MergeSort`, `BubbleSort`, `SearchResult`, `FibonacciSearch`, `LinearSearch`, `SelfTest` Terpadu, Validasi & Analisis Kompleksitas Sorting/Searching |
+| Mohammad Farrel Hafizh Al Bintang 202510370110012 | **`farrelhafizh`** | `ArrayUtils`, `SortResult`, `MergeSort`, `BubbleSort`, `SearchResult`, `FibonacciSearch`, `LinearSearch`, `SelfTest` Terpadu, Validasi & Analisis Kompleksitas Sorting/Searching |
 
 ---
 
@@ -29,7 +29,7 @@ Studi kasus yang digunakan adalah **Antrean Pasien** (`studiKasus = 3`, atribut 
 ## Struktur Proyek
 
 ```text
-TugasAlproPuRel/
+TugasBesarAlgoritmaPemrogramanKelompok9byPutradanFarrel/
 ├── .vscode/
 │   └── settings.json                # Konfigurasi sourcePaths & outputPath VS Code
 ├── docs/
