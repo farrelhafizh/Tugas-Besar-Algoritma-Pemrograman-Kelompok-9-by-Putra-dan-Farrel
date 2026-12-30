@@ -19,10 +19,10 @@ Studi kasus yang digunakan adalah **Antrean Pasien** (`studiKasus = 3`, atribut 
 
 - **Implementasi Murni dari Nol:** Seluruh algoritma sorting dan searching ditulis mandiri tanpa `Arrays.sort()` atau `Arrays.binarySearch()`, lengkap dengan penghitung jumlah perbandingan (*comparison counter*).
 - **Dataset Reproducible & Aman:** Dibangkitkan melalui `DataGenerator` (`seed = 42`) dengan *defensive copy* sebelum pengukuran waktu agar array sumber tidak termutasi.
-- **Self-Test Terpadu (`tubes.test.SelfTest`):** Validasi otomatis untuk `DataGenerator`, *edge case* sorting/searching, dan `CsvExporter`.
-- **Benchmark Otomatis 56 Skenario (`tubes.benchmark.BenchmarkRunner`):** 24 skenario Sorting (2 algoritma × 4 ukuran × 3 kondisi) + 32 skenario Searching (2 algoritma × 4 ukuran × 4 skenario target), rata-rata 5 kali pengukuran dalam nanodetik dan milidetik.
+- **Self-Test Terpadu (`tugasbesaralpro.test.SelfTest`):** Validasi otomatis untuk `DataGenerator`, *edge case* sorting/searching, dan `CsvExporter`.
+- **Benchmark Otomatis 56 Skenario (`tugasbesaralpro.benchmark.BenchmarkRunner`):** 24 skenario Sorting (2 algoritma × 4 ukuran × 3 kondisi) + 32 skenario Searching (2 algoritma × 4 ukuran × 4 skenario target), rata-rata 5 kali pengukuran dalam nanodetik dan milidetik.
 - **Ekspor CSV & Visualisasi Grafik:** Otomatis mengekspor hasil ke `results/*.csv` dan menghasilkan grafik perbandingan ke `results/charts/*.png` melalui `scripts/generate_charts.py`.
-- **Aplikasi CLI Interaktif (`tubes.Main`):** Menu terpadu untuk demo dataset, perbandingan sorting/searching, self-test, dan full benchmark.
+- **Aplikasi CLI Interaktif (`tugasbesaralpro.Main`):** Menu terpadu untuk demo dataset, perbandingan sorting/searching, self-test, dan full benchmark.
 
 ---
 
@@ -36,7 +36,7 @@ TugasBesarAlgoritmaPemrogramanKelompok9byPutradanFarrel/
 │   ├── analisis_kompleksitas.md     # Analisis teoretis & empiris Sorting + Searching
 │   └── panduan_eksekusi.md          # Panduan lengkap kompilasi & eksekusi
 ├── out/
-│   └── tubes/                       # Hasil kompilasi bytecode (.class)
+│   └── tugasbesaralpro/                       # Hasil kompilasi bytecode (.class)
 ├── results/
 │   ├── benchmark_sorting.csv        # 24 skenario benchmark Sorting
 │   ├── benchmark_searching.csv      # 32 skenario benchmark Searching
@@ -44,7 +44,7 @@ TugasBesarAlgoritmaPemrogramanKelompok9byPutradanFarrel/
 │   └── charts/                      # 4 grafik perbandingan PNG
 ├── scripts/
 │   └── generate_charts.py           # Skrip Python (matplotlib) pembuat grafik
-├── src/tubes/
+├── src/tugasbesaralpro/
 │   ├── Main.java                    # Aplikasi CLI interaktif utama
 │   ├── benchmark/
 │   │   ├── BenchmarkRunner.java     # Runner benchmark 56 skenario (5x rata-rata)
